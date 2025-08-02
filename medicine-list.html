@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="uz">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dorilar ro‘yxati</title>
+  <link rel="stylesheet" href="css/medicine-list.css" />
+  <link rel="shortcut icon" href="img/title-admin.png" type="image/x-icon">
+
+</head>
+
+<body>
+
+  <!-- Navbar -->
+  <nav class="admin-navbar">
+    <div class="logo">PharmaAdmin</div>
+    <ul class="nav-links">
+      <li><a href="admin.html">Admin panelga qaytish</a></li>
+    </ul>
+  </nav>
+
+  <!-- Dorilar ro‘yxati -->
+  <div class="container">
+    <h1>Dorilar ro‘yxati</h1>
+    <table>
+      <thead>
+        <tr>
+          <th>Rasm</th>
+          <th>Nomi</th>
+          <th>Narxi</th>
+          <th>Miqdori</th>
+          <th>Amallar</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><img src="img/paratsetamol.jpg" alt="Panadol" /></td>
+          <td>Panadol</td>
+          <td>25,000 so‘m</td>
+          <td>120 dona</td>
+          <td>
+            <button class="edit">✏️</button>
+            <button class="delete">🗑️</button>
+          </td>
+        </tr>
+        <!-- Qo‘shimcha dorilar shu yerga JS orqali ham qo‘shiladi -->
+      </tbody>
+      <tbody>
+        <tr>
+          <td><img src="img/paratsetamol.jpg" alt="Panadol" /></td>
+          <td>Panadol</td>
+          <td>25,000 so‘m</td>
+          <td>120 dona</td>
+          <td>
+            <button class="edit">✏️</button>
+            <button class="delete">🗑️</button>
+          </td>
+        </tr>
+        <!-- Qo‘shimcha dorilar shu yerga JS orqali ham qo‘shiladi -->
+      </tbody>
+      <tbody>
+        <tr>
+          <td><img src="img/stramin.jpg" alt="Panadol" /></td>
+          <td>Panadol</td>
+          <td>25,000 so‘m</td>
+          <td>120 dona</td>
+          <td>
+            <button class="edit">✏️</button>
+            <button class="delete">🗑️</button>
+          </td>
+        </tr>
+        <!-- Qo‘shimcha dorilar shu yerga JS orqali ham qo‘shiladi -->
+      </tbody>
+      <tbody>
+        <tr>
+          <td><img src="img/iboprofen.jpg" alt="Panadol" /></td>
+          <td>Panadol</td>
+          <td>25,000 so‘m</td>
+          <td>120 dona</td>
+          <td>
+            <button class="edit">✏️</button>
+            <button class="delete">🗑️</button>
+          </td>
+        </tr>
+        <!-- Qo‘shimcha dorilar shu yerga JS orqali ham qo‘shiladi -->
+      </tbody>
+    </table>
+  </div>
+  <script>
+    // Dori ma'lumotlarini massiv tarzida saqlaymiz
+    const medicines = [
+      {
+        nomi: "Paracetamol 500mg",
+        narxi: 1200,
+        soni: 50,
+        ishlabChiqaruvchi: "Zdorovye",
+        img: "https://via.placeholder.com/100x100?text=Paracetamol"
+      },
+      {
+        nomi: "Nurofen",
+        narxi: 8500,
+        soni: 25,
+        ishlabChiqaruvchi: "Reckitt Benckiser",
+        img: "https://via.placeholder.com/100x100?text=Nurofen"
+      },
+      {
+        nomi: "Amoxicillin 250mg",
+        narxi: 3500,
+        soni: 100,
+        ishlabChiqaruvchi: "Sandoz",
+        img: "https://via.placeholder.com/100x100?text=Amoxicillin"
+      }
+    ];
+
+    // DOM dan konteynerni olish
+    const container = document.getElementById("medicine-container");
+
+    // Dori ro'yxatini chiqarish funksiyasi
+    function renderMedicines() {
+      medicines.forEach(med => {
+        const card = document.createElement("div");
+        card.className = "medicine-card";
+        card.innerHTML = `
+      <img src="${med.img}" alt="${med.nomi}" />
+      <h2>${med.nomi}</h2>
+      <p><strong>Narxi:</strong> ${med.narxi.toLocaleString("uz-UZ")} so‘m</p>
+      <p><strong>Miqdori:</strong> ${med.soni} dona</p>
+      <p><strong>Ishlab chiqaruvchi:</strong> ${med.ishlabChiqaruvchi}</p>
+    `;
+        container.appendChild(card);
+      });
+    }
+
+    // Sahifa yuklanganda chaqiramiz
+    document.addEventListener("DOMContentLoaded", renderMedicines);
+
+  </script>
+</body>
+
+</html>

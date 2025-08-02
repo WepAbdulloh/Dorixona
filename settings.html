@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Admin Sozlamalar</title>
+  <link rel="stylesheet" href="css/settings.css" />
+  <link rel="shortcut icon" href="img/title-admin.png" type="image/x-icon">
+
+</head>
+
+<body>
+  <div class="navbar">
+    <div class="logo">Admin Panel</div>
+    <div class="nav-links">
+      <a href="admin.html"><button class="logout-btn">Chiqish</button></a>
+    </div>
+  </div>
+
+  <div class="settings-container">
+    <h2>Sozlamalar</h2>
+
+    <form class="settings-form">
+      <label for="name">Ism:</label>
+      <input type="text" id="name" placeholder="Admin ismi" />
+
+      <label for="email">Email:</label>
+      <input type="email" id="email" placeholder="admin@example.com" />
+
+      <label for="password">Yangi parol:</label>
+      <input type="password" id="password" placeholder="********" />
+
+      <label for="theme">Rejim:</label>
+      <select id="theme">
+        <option value="light">Light</option>
+        <option value="dark">Dark</option>
+      </select>
+
+      <button type="submit">Saqlash</button>
+    </form>
+  </div>
+
+  <script src="settings.js"></script>
+</body>
+
+</html>

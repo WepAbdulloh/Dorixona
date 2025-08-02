@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="uz">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dori Market – Onlayn Dorixona</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="shortcut icon" href="img/title-image.avif" type="image/x-icon">
+</head>
+
+<body>
+
+  <!-- Preloader -->
+  <div id="preloader">
+    <div class="loader"></div>
+  </div>
+
+  <!-- Header -->
+  <header class="navbar">
+    <div class="logo">💊 DoriMarket</div>
+    <nav class="nav-links">
+      <a href="index.html">Bosh sahifa</a>
+      <a href="products.html">Dorilar</a>
+      <a href="cart.html">Savat</a>
+      <a href="contact.html">Aloqa</a>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero animate-up">
+    <h1>Tez yetkaziladi. Ishonchli narxlar.</h1>
+    <p>Reseptli va reseptsiz dori vositalari endi bitta klikda.</p>
+    <a href="products.html" class="btn-hero">Mahsulotlar</a>
+  </section>
+
+  <!-- Kategoriyalar -->
+  <section class="categories">
+    <h2>Kategoriyalar</h2>
+    <div class="category-grid">
+      <div class="category-card animate-up">🩺 Dori vositalari</div>
+      <div class="category-card animate-up">💪 Vitaminlar</div>
+      <div class="category-card animate-up">👶 Bolalar uchun</div>
+      <div class="category-card animate-up">🧴 Kosmetika</div>
+      <div class="category-card animate-up">🏥 Tibbiy asboblar</div>
+    </div>
+  </section>
+  <!-- Admin Panelga Kirish Tugmasi -->
+  <button id="adminLoginBtn" class="admin-button">👨‍⚕️ Admin Panelga Kirish</button>
+
+  <!-- Parol sorovchi Modal -->
+  <div class="modal" id="adminModal">
+    <div class="modal-content">
+      <span class="close" id="closeModal">&times;</span>
+      <h3>Parol kiriting: admin123</h3>
+      <input type="password" id="adminPassword" placeholder="Parol..." />
+      <button id="submitPassword">Kirish</button>
+    </div>
+  </div>
+  <!-- Footer -->
+  <footer class="footer">
+    <p>© 2025 DoriMarket. Barcha huquqlar himoyalangan.</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script>
+    const adminBtn = document.getElementById('adminLoginBtn');
+    const modal = document.getElementById('adminModal');
+    const closeBtn = document.getElementById('closeModal');
+    const submitPassword = document.getElementById('submitPassword');
+
+    // Modalni ochish
+    adminBtn.addEventListener('click', () => {
+      modal.style.display = 'block';
+    });
+
+    // Modalni yopish
+    closeBtn.addEventListener('click', () => {
+      modal.style.display = 'none';
+    });
+
+    // Tashqariga bosilganda yopish
+    window.addEventListener('click', (e) => {
+      if (e.target === modal) {
+        modal.style.display = 'none';
+      }
+    });
+
+    // Parol tekshirish
+    submitPassword.addEventListener('click', () => {
+      const password = document.getElementById('adminPassword').value;
+      if (password === 'admin123') {
+        window.location.href = 'admin.html';
+      } else {
+        alert('❌ Parol noto‘g‘ri!');
+      }
+    });
+  </script>
+</body>
+
+</html>

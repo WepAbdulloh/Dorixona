@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="uz">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Buyurtmalar | Admin Panel</title>
+  <link rel="stylesheet" href="css/orders.css">
+  <link rel="shortcut icon" href="img/title-admin.png" type="image/x-icon">
+
+</head>
+
+<body>
+
+  <nav class="navbar">
+    <!-- Navbar qismi -->
+    <nav class="admin-navbar">
+      <div class="logo">PharmaAdmin</div>
+      <ul class="nav-links">
+        <li><a href="admin.html" class="logout">Saytga qaytish</a></li>
+      </ul>
+    </nav>
+
+  </nav>
+
+  <div class="orders-container">
+    <h2>Buyurtmalar ro'yxati</h2>
+
+    <input type="text" placeholder="Foydalanuvchi nomi bo‘yicha qidiring..." class="search-input">
+
+    <table class="orders-table">
+      <thead>
+        <tr>
+          <th>ID</th>
+          <th>Foydalanuvchi</th>
+          <th>Dori nomlari</th>
+          <th>Umumiy narx</th>
+          <th>Status</th>
+          <th>Amallar</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>#101</td>
+          <td>Jasur Karimov</td>
+          <td>Paracetamol, Aspirin</td>
+          <td>45 000 so'm</td>
+          <td><span class="badge pending">Yangi</span></td>
+          <td>
+            <button class="action-btn confirm">Tasdiqlash</button>
+            <button class="action-btn cancel">Bekor qilish</button>
+          </td>
+        </tr>
+        <!-- Boshqa buyurtmalar shu yerga dinamik keladi -->
+      </tbody>
+    </table>
+  </div>
+
+  <script src="js/orders.js"></script>
+</body>
+
+</html>

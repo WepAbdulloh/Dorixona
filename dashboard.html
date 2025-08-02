@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="uz">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Admin Dashboard</title>
+  <link rel="stylesheet" href="css/dashboard.css" />
+  <link rel="shortcut icon" href="img/title-admin.png" type="image/x-icon">
+
+</head>
+
+<body>
+
+  <!-- Navbar -->
+  <div class="admin-navbar">
+    <div class="logo">PharmaAdmin</div>
+    <ul class="nav-links">
+      <li><a href="admin.html" class="active">Admin sahifaga chiqish</a></li>
+    </ul>
+  </div>
+
+  <!-- Dashboard Content -->
+  <div class="dashboard-container">
+    <h1>📊 Dashboard</h1>
+
+    <div class="cards">
+      <div class="card">
+        <h2>💊 Dorilar soni</h2>
+        <p>126 ta</p>
+      </div>
+      <div class="card">
+        <h2>📦 Buyurtmalar</h2>
+        <p>58 ta</p>
+      </div>
+      <div class="card">
+        <h2>👥 Foydalanuvchilar</h2>
+        <p>34 ta</p>
+      </div>
+      <div class="card">
+        <h2>📈 Kunlik savdo</h2>
+        <p>450,000 so‘m</p>
+      </div>
+    </div>
+  </div>
+  <script>
+    // Statistika ma'lumotlari (backenddan keladi deb tasavvur qilamiz)
+    const stats = {
+      dorilar: 126,
+      buyurtmalar: 58,
+      foydalanuvchilar: 34,
+      kunlikSavdo: 450000
+    };
+
+    // DOM elementlarni olish
+    const cardElements = document.querySelectorAll(".card");
+
+    // Har bir statistikani elementga joylash
+    cardElements.forEach(card => {
+      const title = card.querySelector("h2").textContent;
+
+      if (title.includes("Dorilar")) {
+        card.querySelector("p").textContent = stats.dorilar + " ta";
+      } else if (title.includes("Buyurtmalar")) {
+        card.querySelector("p").textContent = stats.buyurtmalar + " ta";
+      } else if (title.includes("Foydalanuvchilar")) {
+        card.querySelector("p").textContent = stats.foydalanuvchilar + " ta";
+      } else if (title.includes("Kunlik")) {
+        card.querySelector("p").textContent = stats.kunlikSavdo.toLocaleString("uz-UZ") + " so‘m";
+      }
+    });
+
+  </script>
+</body>
+
+</html>

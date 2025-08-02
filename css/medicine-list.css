@@ -1,0 +1,129 @@
+body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+  background-color: #f4f6f9;
+}
+
+/* Navbar stillari avvalgisidan olinadi (shu faylga ko‘chirib qo‘ying) */
+
+/* Container */
+.container {
+  max-width: 1200px;
+  margin: 30px auto;
+  background: #fff;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.1);
+}
+
+/* Sarlavha */
+.container h1 {
+  text-align: center;
+  margin-bottom: 25px;
+  font-size: 28px;
+  color: #2c3e50;
+}
+
+/* Jadval */
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+thead {
+  background: linear-gradient(to right, #2980b9, #6dd5fa);
+  color: white;
+}
+
+thead th {
+  padding: 14px;
+  text-align: left;
+  font-size: 16px;
+}
+
+tbody td {
+  padding: 12px;
+  border-bottom: 1px solid #ddd;
+  vertical-align: middle;
+}
+
+tbody tr:hover {
+  background-color: #f1f1f1;
+}
+
+td img {
+  width: 50px;
+  border-radius: 8px;
+}
+
+/* Tugmalar */
+button.edit,
+button.delete {
+  padding: 6px 12px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 16px;
+  margin-right: 5px;
+  transition: 0.3s;
+}
+
+button.edit {
+  background-color: #27ae60;
+  color: white;
+}
+
+button.edit:hover {
+  background-color: #219150;
+}
+
+button.delete {
+  background-color: #c0392b;
+  color: white;
+}
+
+button.delete:hover {
+  background-color: #a93226;
+}
+/* Admin Navbar */
+.admin-navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #2c3e50;
+  color: white;
+  padding: 15px 30px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.admin-navbar .logo {
+  font-size: 22px;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+.admin-navbar .nav-links {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+  margin: 0;
+  padding: 0;
+}
+
+.admin-navbar .nav-links li a {
+  color: white;
+  text-decoration: none;
+  font-size: 16px;
+  padding: 6px 10px;
+  border-radius: 6px;
+  transition: background 0.3s ease;
+}
+
+.admin-navbar .nav-links li a:hover,
+.admin-navbar .nav-links li a.active {
+  background-color: #1abc9c;
+  color: #fff;
+}

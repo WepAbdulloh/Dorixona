@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="uz">
+
+<head>
+  <meta charset="UTF-8" />
+  <title>Foydalanuvchilar | Admin Panel</title>
+  <link rel="stylesheet" href="admin-navbar.css" />
+  <link rel="shortcut icon" href="img/title-admin.png" type="image/x-icon">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: "Segoe UI", sans-serif;
+      background: #f4f6f8;
+    }
+
+    .container {
+      max-width: 1000px;
+      margin: 30px auto;
+      background: white;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 0 12px rgba(0, 0, 0, 0.1);
+    }
+
+    h2 {
+      margin-bottom: 20px;
+      color: #00695c;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+
+    th,
+    td {
+      text-align: left;
+      padding: 12px;
+      border-bottom: 1px solid #ddd;
+    }
+
+    th {
+      background: #e0f2f1;
+      color: #004d40;
+    }
+
+    .action-btn {
+      padding: 6px 10px;
+      margin-right: 5px;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      color: white;
+    }
+
+    .view-btn {
+      background-color: #2196f3;
+    }
+
+    .delete-btn {
+      background-color: #e53935;
+    }
+
+    .action-btn:hover {
+      opacity: 0.9;
+    }
+
+    /* admin-navbar.css */
+
+    .navbar {
+      width: 96%;
+      background-color: #004d40;
+      padding: 15px 30px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      color: white;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    .navbar .logo {
+      font-size: 22px;
+      font-weight: bold;
+      letter-spacing: 1px;
+    }
+
+    .navbar .nav-links {
+      display: flex;
+      gap: 20px;
+    }
+
+    .navbar .nav-links a {
+      text-decoration: none;
+      color: white;
+      font-size: 16px;
+      padding: 6px 12px;
+      border-radius: 8px;
+      transition: background-color 0.3s ease;
+    }
+
+    .navbar .nav-links a:hover {
+      background-color: #00695c;
+    }
+
+    .logout-btn {
+      background-color: #e53935;
+      color: white;
+      border: none;
+      padding: 8px 14px;
+      font-size: 15px;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+
+    .logout-btn:hover {
+      background-color: #c62828;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Navbar (shu faylni boshqa sahifalardek chaqiring yoki shu yerga qo‘ying) -->
+  <div class="navbar">
+    <div class="logo">💊 Admin Panel</div>
+    <div class="nav-links">
+    </div>
+    <a href="admin.html"><button class="logout-btn" onclick="logout()">Chiqish</button></a>
+  </div>
+
+  <div class="container">
+    <h2>Foydalanuvchilar ro‘yxati</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>#</th>
+          <th>Ism</th>
+          <th>Email</th>
+          <th>Rol</th>
+          <th>Harakat</th>
+        </tr>
+      </thead>
+      <tbody id="userTableBody">
+        <!-- JS orqali foydalanuvchilar qo‘shiladi -->
+      </tbody>
+    </table>
+  </div>
+
+  <script>
+    const users = [
+      { id: 1, name: "Sardor Qodirov", email: "sardor@gmail.com", role: "Admin" },
+      { id: 2, name: "Nilufar Abdurahmonova", email: "nilufar@gmail.com", role: "User" },
+      { id: 3, name: "Jasur Murodov", email: "jasur@gmail.com", role: "User" }
+    ];
+
+    const tbody = document.getElementById("userTableBody");
+
+    users.forEach(user => {
+      const row = document.createElement("tr");
+      row.innerHTML = `
+        <td>${user.id}</td>
+        <td>${user.name}</td>
+        <td>${user.email}</td>
+        <td>${user.role}</td>
+        <td>
+          <button class="action-btn view-btn" onclick="alert('👁 ${user.name} haqida ma’lumot')">Ko‘rish</button>
+          <button class="action-btn delete-btn" onclick="deleteUser(${user.id})">O‘chirish</button>
+        </td>
+      `;
+      tbody.appendChild(row);
+    });
+
+    function deleteUser(id) {
+      const confirmed = confirm("Haqiqatan ham bu foydalanuvchini o‘chirmoqchimisiz?");
+      if (confirmed) {
+        alert(`Foydalanuvchi ID: ${id} o‘chirildi`);
+        location.reload(); // Bu vaqtincha
+      }
+    }
+
+    function logout() {
+      window.location.href = "index.html";
+    }
+  </script>
+
+</body>
+
+</html>

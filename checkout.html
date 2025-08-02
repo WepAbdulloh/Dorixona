@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="uz">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Buyurtma | DoriMarket</title>
+  <link rel="shortcut icon" href="img/title-image.avif" type="image/x-icon">
+  <link rel="stylesheet" href="css/style.css" />
+
+</head>
+
+<body>
+
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="logo">💊 DoriMarket</div>
+    <nav class="nav-links">
+      <a href="index.html">Bosh sahifa</a>
+      <a href="products.html">Dorilar</a>
+      <a href="cart.html">Savat</a>
+      <a href="contact.html">Aloqa</a>
+    </nav>
+  </header>
+
+  <!-- Buyurtma forma -->
+  <section class="checkout-section">
+    <h2>Buyurtma berish</h2>
+    <form id="checkout-form" class="checkout-form">
+
+      <label for="name">Ismingiz:</label>
+      <input type="text" id="name" required placeholder="Ismingizni kiriting" />
+
+      <label for="phone">Telefon raqamingiz:</label>
+      <input type="tel" id="phone" required placeholder="+998 90 123 45 67" />
+
+      <label for="address">Yetkazib berish manzili:</label>
+      <textarea id="address" required placeholder="Toshkent shahar, Chilonzor 1-kvartal, 10-uy"></textarea>
+
+      <label for="delivery">Yetkazib berish usuli:</label>
+      <select id="delivery" required>
+        <option value="kuryer">Kuryer orqali (1 kun ichida)</option>
+        <option value="pochta">Pochta orqali (2-3 kun)</option>
+      </select>
+
+      <label for="payment">To‘lov usuli:</label>
+      <select id="payment" required>
+        <option value="naqd">Naqd pulda</option>
+        <option value="karta">Karta orqali (payme / click)</option>
+      </select>
+
+      <button type="submit" class="submit-btn">Buyurtma berish</button>
+    </form>
+
+    <div id="success-msg" class="success-msg" style="display:none;">
+      ✅ Buyurtmangiz muvaffaqiyatli yuborildi! Tez orada siz bilan bog'lanamiz.
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>© 2025 DoriMarket. Barcha huquqlar himoyalangan.</p>
+  </footer>
+
+  <script src="js/checkout.js"></script>
+</body>
+
+</html>

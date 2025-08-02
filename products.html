@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="uz">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dorilar | DoriMarket</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="shortcut icon" href="img/title-image.avif" type="image/x-icon">
+</head>
+
+<body>
+
+  <!-- Header -->
+  <header class="navbar">
+    <div class="logo">💊 DoriMarket</div>
+    <nav class="nav-links">
+      <a href="index.html">Bosh sahifa</a>
+      <a href="products.html">Dorilar</a>
+      <a href="cart.html">Savat</a>
+      <a href="contact.html">Aloqa</a>
+    </nav>
+  </header>
+
+  <!-- Mahsulotlar -->
+  <section class="products">
+    <h2>Dori vositalari</h2>
+    <div class="product-grid">
+
+      <!-- Mahsulot 1 -->
+      <div class="product-card"
+        onclick="showModal('Paratsetamol', 'Og‘riq qoldiruvchi va isitmani tushiruvchi.', '15000 so‘m')">
+        <img src="img/paratsetamol.jpg" alt="Paratsetamol" />
+        <h3>Paratsetamol</h3>
+        <p>15000 so‘m</p>
+        <button class="add-btn">Savatga qo‘shish</button>
+      </div>
+
+      <!-- Mahsulot 2 -->
+      <div class="product-card"
+        onclick="showModal('Ibuprofen', 'Yallig‘lanishga qarshi va og‘riqni kamaytiruvchi.', '20000 so‘m')">
+        <img src="img/iboprofen.jpg" alt="Ibuprofen" />
+        <h3>Ibuprofen</h3>
+        <p>20000 so‘m</p>
+        <button class="add-btn">Savatga qo‘shish</button>
+      </div>
+
+      <!-- Mahsulot 3 -->
+      <div class="product-card"
+        onclick="showModal('Tsitramon', 'Bosimni tushiruvchi, bosh og‘rig‘i uchun.', '18000 so‘m')">
+        <img src="img/stramin.jpg" alt="Tsitramon" />
+        <h3>Tsitramon</h3>
+        <p>18000 so‘m</p>
+        <button class="add-btn">Savatga qo‘shish</button>
+      </div>
+      <!-- Mahsulot 1 -->
+      <div class="product-card"
+        onclick="showModal('Paratsetamol', 'Og‘riq qoldiruvchi va isitmani tushiruvchi.', '15000 so‘m')">
+        <img src="img/paratsetamol.jpg" alt="Paratsetamol" />
+        <h3>Paratsetamol</h3>
+        <p>15000 so‘m</p>
+        <button class="add-btn">Savatga qo‘shish</button>
+      </div>
+
+      <!-- Mahsulot 2 -->
+      <div class="product-card"
+        onclick="showModal('Ibuprofen', 'Yallig‘lanishga qarshi va og‘riqni kamaytiruvchi.', '20000 so‘m')">
+        <img src="img/iboprofen.jpg" alt="Ibuprofen" />
+        <h3>Ibuprofen</h3>
+        <p>20000 so‘m</p>
+        <button class="add-btn">Savatga qo‘shish</button>
+      </div>
+
+      <!-- Mahsulot 3 -->
+      <div class="product-card"
+        onclick="showModal('Tsitramon', 'Bosimni tushiruvchi, bosh og‘rig‘i uchun.', '18000 so‘m')">
+        <img src="img/stramin.jpg" alt="Tsitramon" />
+        <h3>Tsitramon</h3>
+        <p>18000 so‘m</p>
+        <button class="add-btn">Savatga qo‘shish</button>
+      </div>
+      <!-- Mahsulot 1 -->
+      <div class="product-card"
+        onclick="showModal('Paratsetamol', 'Og‘riq qoldiruvchi va isitmani tushiruvchi.', '15000 so‘m')">
+        <img src="img/paratsetamol.jpg" alt="Paratsetamol" />
+        <h3>Paratsetamol</h3>
+        <p>15000 so‘m</p>
+        <button class="add-btn">Savatga qo‘shish</button>
+      </div>
+
+      <!-- Mahsulot 2 -->
+      <div class="product-card"
+        onclick="showModal('Ibuprofen', 'Yallig‘lanishga qarshi va og‘riqni kamaytiruvchi.', '20000 so‘m')">
+        <img src="img/iboprofen.jpg" alt="Ibuprofen" />
+        <h3>Ibuprofen</h3>
+        <p>20000 so‘m</p>
+        <button class="add-btn">Savatga qo‘shish</button>
+      </div>
+
+      <!-- Mahsulot 3 -->
+      <div class="product-card"
+        onclick="showModal('Tsitramon', 'Bosimni tushiruvchi, bosh og‘rig‘i uchun.', '18000 so‘m')">
+        <img src="img/stramin.jpg" alt="Tsitramon" />
+        <h3>Tsitramon</h3>
+        <p>18000 so‘m</p>
+        <button class="add-btn">Savatga qo‘shish</button>
+      </div>
+      <!-- Mahsulot 3 -->
+      <div class="product-card"
+        onclick="showModal('Tsitramon', 'Bosimni tushiruvchi, bosh og‘rig‘i uchun.', '18000 so‘m')">
+        <img src="img/stramin.jpg" alt="Tsitramon" />
+        <h3>Tsitramon</h3>
+        <p>18000 so‘m</p>
+        <button class="add-btn">Savatga qo‘shish</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Modal oynasi -->
+  <div class="modal" id="productModal">
+    <div class="modal-content">
+      <span class="close-btn" onclick="closeModal()">&times;</span>
+      <h2 id="modalTitle"></h2>
+      <p id="modalDesc"></p>
+      <p><strong id="modalPrice"></strong></p>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <p>© 2025 DoriMarket. Barcha huquqlar himoyalangan.</p>
+  </footer>
+
+  <script src="js/products.js"></script>
+</body>
+
+</html>

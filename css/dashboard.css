@@ -1,0 +1,85 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: #f4f6f8;
+  color: #2c3e50;
+}
+
+/* Navbar (import or reuse previous CSS if already done) */
+.admin-navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #2c3e50;
+  color: white;
+  padding: 15px 30px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.admin-navbar .logo {
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.admin-navbar .nav-links {
+  display: flex;
+  list-style: none;
+  gap: 25px;
+}
+
+.admin-navbar .nav-links li a {
+  color: white;
+  text-decoration: none;
+  font-size: 16px;
+  padding: 6px 10px;
+  border-radius: 6px;
+  transition: background 0.3s ease;
+}
+
+.admin-navbar .nav-links li a:hover,
+.admin-navbar .nav-links li a.active {
+  background-color: #1abc9c;
+}
+
+/* Dashboard content */
+.dashboard-container {
+  padding: 30px;
+}
+
+.dashboard-container h1 {
+  margin-bottom: 25px;
+  font-size: 28px;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 16px rgba(0,0,0,0.15);
+}
+
+.card h2 {
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+.card p {
+  font-size: 22px;
+  font-weight: bold;
+  color: #1abc9c;
+}

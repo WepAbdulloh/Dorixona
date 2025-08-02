@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="uz">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Panel - Dorixona.uz</title>
+  <link rel="stylesheet" href="css/admin.css">
+  <link rel="shortcut icon" href="img/title-admin.png" type="image/x-icon">
+</head>
+
+<body>
+  <div class="admin-container">
+    <aside class="sidebar">
+      <h2>💊 Admin Panel</h2>
+      <nav>
+        <a href="index.html">🏠 Admindan chiqish</a>
+        <a href="dashboard.html">📦 Dashboard</a>
+        <a href="orders.html">🛒 Buyurtmalar</a>
+        <a href="users.html">👥 Foydalanuvchilar</a>
+        <a href="add-medicine.html">➕ Dori qo‘shish</a>
+        <a href="medicine-list.html">📟 Dorilar ro'yxati</a>
+        <a href="settings.html">⚙️ Sozlamalar</a>
+      </nav>
+    </aside>
+
+    <main class="dashboard">
+      <h1>Admin boshqaruv paneliga xush kelibsiz!</h1>
+      <div class="cards">
+        <div class="card">
+          <h3>Jami dorilar</h3>
+          <p>120 ta</p>
+        </div>
+        <div class="card">
+          <h3>Aktiv buyurtmalar</h3>
+          <p>35 ta</p>
+        </div>
+        <div class="card">
+          <h3>Foydalanuvchilar</h3>
+          <p>72 nafar</p>
+        </div>
+      </div>
+    </main>
+  </div>
+  <style>
+    body {
+      margin: 0;
+      font-family: "Segoe UI", sans-serif;
+    }
+
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 0 20px;
+      background: #00695c;
+      color: white;
+      height: 60px;
+    }
+
+    .navbar .logo {
+      font-size: 22px;
+      font-weight: bold;
+    }
+
+    .navbar .nav-links {
+      display: flex;
+      gap: 20px;
+    }
+
+    .nav-links a {
+      color: white;
+      text-decoration: none;
+      font-weight: 500;
+      transition: 0.3s;
+    }
+
+    .nav-links a:hover {
+      text-decoration: underline;
+    }
+
+    .logout-btn {
+      background: #004d40;
+      border: none;
+      padding: 6px 12px;
+      border-radius: 6px;
+      color: white;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .logout-btn:hover {
+      background: #00332b;
+    }
+  </style>
+  </head>
+
+  <body>
+
+    <!-- Navbar -->
+    <div class="navbar">
+      <div class="logo">💊 Admin Panel</div>
+      <div class="nav-links">
+        <a href="admin.html">Dashboard</a>
+        <a href="products.html">Mahsulotlar</a>
+        <a href="orders.html">Buyurtmalar</a>
+        <a href="users.html">Foydalanuvchilar</a>
+      </div>
+      <button class="logout-btn" onclick="logout()">Chiqish</button>
+    </div>
+
+    <script>
+      function logout() {
+        alert("Admin paneldan chiqildi.");
+        window.location.href = "index.html"; // Asosiy sahifaga qaytadi
+      }
+    </script>
+  </body>
+
+</html>
